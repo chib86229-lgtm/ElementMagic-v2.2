@@ -1,0 +1,16 @@
+{
+  "elementmagic.name": "ElementMagic V2",
+  "category.elementmagic.skills": "ElementMagic - Kỹ năng",
+  "key.elementmagic.skill_1": "Chiêu 1 (Z)",
+  "key.elementmagic.skill_2": "Chiêu 2 (X)",
+  "key.elementmagic.skill_3": "Chiêu 3 (C)",
+  "key.elementmagic.skill_4": "Chiêu 4 (V)",
+  "key.elementmagic.skill_5": "Chiêu 5 (B)",
+  "key.elementmagic.skill_6": "Chiêu 6 (F)",
+  "item.elementmagic.mana_potion_common": "Thuốc Hồi Mana (Phổ Thông - 5%)",
+  "item.elementmagic.mana_potion_rare": "Thuốc Hồi Mana (Hiếm - 20%)",
+  "item.elementmagic.mana_potion_epic": "Thuốc Hồi Mana (Sử Thi - 40%)",
+  "item.elementmagic.mana_potion_mythic": "Thuốc Hồi Mana (Huyền Thoại - 70%)",
+  "item.elementmagic.mana_potion_champion": "Thuốc Hồi Mana (Vô Địch - 90%)",
+  "item.elementmagic.wolf_king_fang": "Nanh Sói Vương"
+}

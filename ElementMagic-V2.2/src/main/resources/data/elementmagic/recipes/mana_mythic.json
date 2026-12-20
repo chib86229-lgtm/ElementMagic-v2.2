@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:potion" },
+    { "item": "minecraft:nether_wart" },
+    { "item": "minecraft:nether_wart" },
+    { "item": "minecraft:emerald" }
+  ],
+  "result": {
+    "id": "elementmagic:mana_potion_mythic",
+    "count": 1
+  }
+}
